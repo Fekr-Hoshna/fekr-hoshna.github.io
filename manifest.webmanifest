@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Hoshna Learning Space – حوشنا",
+  "short_name": "Hoshna",
+  "description": "Attendance, children and reports of Hoshna Learning Space (Fekr Community Development Foundation).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff8ec",
+  "theme_color": "#1f3a5f",
+  "lang": "en",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
